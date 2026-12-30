@@ -1,0 +1,16 @@
+models:
+  - name: pedidos
+    columns:
+      - name: pedido_id
+        data_tests:
+          - unique
+          - not_null
+      - name: cliente_id
+        data_tests:
+          - not_null
+      - name: estado
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["Entregado", "Devuelto", "Cancelado"]

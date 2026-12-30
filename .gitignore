@@ -1,0 +1,21 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.DS_Store
+
+# Los datos se descargan con datos/descargar.py
+*.csv
+datos/LEEME.txt
+
+# Lo que crean los programas al ejecutarlos
+*.zip
+*.log
+*.jsonl
+*.nbconvert.ipynb
+salida/
+registro.txt
+06-llm-locales-privacidad/entrega/
